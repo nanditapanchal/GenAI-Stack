@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+PyMuPDF>=1.18.0
+chromadb
+openai
+psycopg2-binary
+python-dotenv

@@ -1,0 +1,8 @@
+Demo Script - GenAI Stack
+
+1. Intro: Describe the project goal.
+2. Dashboard: Show 'My Stacks' and create a new stack modal.
+3. Workflow Editor: Drag components, connect them, show the canvas.
+4. Upload document: (backend) show uploading a PDF and embedding step.
+5. Chat: Open chat and ask a question; show LLM response.
+6. Conclusion: Discuss extensibility and next steps.
